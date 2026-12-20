@@ -195,5 +195,19 @@
       }
     ],
     "n": 229
+  },
+  {
+    "id": "veselyi-delfin-2026",
+    "title": "Чемпионат Республики Молдова среди юниоров «Весёлый дельфин»",
+    "short": "Весёлый дельфин",
+    "place": "г. Бельцы",
+    "pool": "25 м",
+    "date": "17–19.12.2026",
+    "start": "2026-12-17",
+    "files": [],
+    "n": 310,
+    "nfix": true,
+    "note": "Итоговый протокол (избранные спортсмены) будет добавлен позже.",
+    "venue": "Scoala sportiva specializata pentru copii si juniori rezarve olimpice de probe pe apa mun. Balti, бассейн «Дельфин»"
   }
 ]
