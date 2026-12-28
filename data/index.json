@@ -247,11 +247,12 @@
    {
     "name": "novogodnie_starty_2026.xlsx",
     "kinds": [
+     "itog",
      "start"
     ]
    }
   ],
-  "n": 112
+  "n": 113
  },
  {
   "id": "mercishor-2027",
